@@ -37,9 +37,10 @@
             label1.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.Location = new Point(332, 291);
             label1.Name = "label1";
-            label1.Size = new Size(432, 41);
+            label1.Size = new Size(102, 41);
             label1.TabIndex = 1;
-            label1.Text = "DASH ADMIN PLACEHOLDER";
+            label1.Text = "hahae";
+            label1.Click += label1_Click;
             // 
             // AdminDash
             // 
